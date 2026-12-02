@@ -1,2 +1,2 @@
-from .everything_voidtools import *
+from everything_voidtools import *
 
