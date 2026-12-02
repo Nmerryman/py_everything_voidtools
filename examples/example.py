@@ -1,18 +1,18 @@
-import everything_search as es
+import everything_voidtools as ev
 
 
 def search():
     try:
-        with es.Client() as client:
+        with ev.Client() as client:
             print(f"Everything version: {client.version()}")
 
             print("\nSearching for first 5 '*.py' files, sorted by modified date:")
-            search_flags = es.Request.FULL_PATH_AND_FILE_NAME | es.Request.SIZE | es.Request.DATE_MODIFIED
+            search_flags = ev.Request.FULL_PATH_AND_FILE_NAME | ev.Request.SIZE | ev.Request.DATE_MODIFIED
             results = client.search(
                 "*.py",
                 limit=5,
                 flags=search_flags,
-                sort=es.Sort.DATE_MODIFIED_DESCENDING
+                sort=ev.Sort.DATE_MODIFIED_DESCENDING
             )
             for item in results:
                 size_kb = f"{item.size / 1024:.2f} KB" if item.size is not None else "N/A"
@@ -22,7 +22,7 @@ def search():
 
     except FileNotFoundError:
         print("Error: Everything64.dll not found. Please place it in the correct directory.")
-    except es.SDKError as e:
+    except ev.SDKError as e:
         print(f"An SDK error occurred: {e}")
 
 

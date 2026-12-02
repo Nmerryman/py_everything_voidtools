@@ -1,6 +1,6 @@
-# Everything Tool
+# Everything
 
-`Everything Tool` is a type-safe Python SDK designed to interface with the `Everything` file search software for Windows. It provides a clean, object-oriented API to harness the full power of Everything's instant search capabilities.
+`Everything voidtools` is a type-safe Python SDK designed to interface with the `Everything` file search software for Windows. It provides a clean, object-oriented API to harness the full power of Everything's instant search capabilities.
 
 
 
@@ -14,7 +14,7 @@ This project uses IPC (Inter-Process Communication) to communicate with `Everyth
 
 ## Usage Example
 
-Here is a basic example demonstrating how to use `Everything Tool` to find the 5 most recently modified Python files on your system.
+Here is a basic example demonstrating how to use `Everything` to find the 5 most recently modified Python files on your system.
 
 ```python
 from everything_search import Client, Request, Sort, SDKError
