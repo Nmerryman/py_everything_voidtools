@@ -1,6 +1,6 @@
 [project]
 name = "everything-voidtools"
-version = "0.1.0"
+version = "0.1.1"
 description = "A packaged version of a nice everything interface."
 readme = "README.md"
 authors = [
